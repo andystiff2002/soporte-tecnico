@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>STIFF NOVA | Soporte Técnico</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#f4f7fc;
+}
+
+header{
+background:#0d47a1;
+color:white;
+padding:20px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+position:sticky;
+top:0;
+z-index:100;
+}
+
+.logo{
+font-size:30px;
+font-weight:bold;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin-left:25px;
+font-weight:bold;
+}
+
+.hero{
+height:90vh;
+background:
+linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,.6)),
+url("https://images.unsplash.com/photo-1516321318423-f06f85e504b3?q=80&w=1500");
+
+background-size:cover;
+background-position:center;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+color:white;
+padding:20px;
+}
+
+.hero-content h1{
+font-size:58px;
+margin-bottom:20px;
+}
+
+.hero-content p{
+font-size:20px;
+max-width:700px;
+margin:auto;
+margin-bottom:30px;
+}
+
+.btn{
+display:inline-block;
+padding:15px 30px;
+background:#25D366;
+color:white;
+border-radius:30px;
+text-decoration:none;
+font-weight:bold;
+transition:.4s;
+}
+
+.btn:hover{
+transform:scale(1.1);
+}
+
+section{
+padding:80px 8%;
+}
+
+.titulo{
+text-align:center;
+font-size:35px;
+margin-bottom:15px;
+color:#0d47a1;
+}
+
+.sub{
+text-align:center;
+color:gray;
+margin-bottom:50px;
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+.card{
+background:white;
+padding:30px;
+border-radius:20px;
+box-shadow:0 5px 20px rgba(0,0,0,.1);
+text-align:center;
+transition:.4s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+}
+
+.icon{
+font-size:55px;
+margin-bottom:15px;
+}
+
+.about{
+background:white;
+padding:40px;
+border-radius:20px;
+box-shadow:0 5px 20px rgba(0,0,0,.1);
+text-align:center;
+}
+
+.plan{
+background:#0d47a1;
+color:white;
+}
+
+.precio{
+font-size:35px;
+font-weight:bold;
+margin:20px;
+}
+
+.contacto{
+background:#111;
+color:white;
+text-align:center;
+}
+
+footer{
+background:black;
+color:white;
+padding:20px;
+text-align:center;
+}
+
+.whatsapp{
+position:fixed;
+bottom:20px;
+right:20px;
+width:70px;
+height:70px;
+background:#25D366;
+border-radius:50%;
+display:flex;
+justify-content:center;
+align-items:center;
+font-size:35px;
+color:white;
+text-decoration:none;
+box-shadow:0 5px 20px rgba(0,0,0,.3);
+}
+
+@media(max-width:700px){
+
+header{
+flex-direction:column;
+}
+
+nav{
+margin-top:15px;
+}
+
+.hero-content h1{
+font-size:35px;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">
+STIFF NOVA
+</div>
+
+<nav>
+
+<a href="#inicio">Inicio</a>
+<a href="#servicios">Servicios</a>
+<a href="#planes">Planes</a>
+<a href="#contacto">Contacto</a>
+
+</nav>
+
+</header>
+
+<section class="hero" id="inicio">
+
+<div class="hero-content">
+
+<h1>Soporte Técnico Profesional</h1>
+
+<p>
+Soluciones rápidas y seguras para computadoras,
+laptops, mantenimiento, impresoras, instalación
+de programas y soporte remoto.
+</p>
+
+<a class="btn"
+href="https://wa.me/51966611982?text=Hola,%20quiero%20solicitar%20soporte%20técnico%20con%20STIFF%20NOVA"
+target="_blank">
+
+Solicitar soporte
+
+</a>
+
+</div>
+
+</section>
+
+<section id="servicios">
+
+<h2 class="titulo">
+Nuestros Servicios
+</h2>
+
+<p class="sub">
+Atención personalizada para hogares y empresas
+</p>
+
+<div class="grid">
+
+<div class="card">
+<div class="icon">💻</div>
+<h3>Mantenimiento</h3>
+<p>Limpieza física y optimización.</p>
+</div>
+
+<div class="card">
+<div class="icon">🛡️</div>
+<h3>Eliminación de Virus</h3>
+<p>Protección y seguridad de equipos.</p>
+</div>
+
+<div class="card">
+<div class="icon">🖨️</div>
+<h3>Impresoras</h3>
+<p>Instalación y soporte.</p>
+</div>
+
+<div class="card">
+<div class="icon">⚙️</div>
+<h3>Instalación Software</h3>
+<p>Office y programas.</p>
+</div>
+
+<div class="card">
+<div class="icon">📞</div>
+<h3>Soporte Remoto</h3>
+<p>Atención sin salir de casa.</p>
+</div>
+
+</div>
+
+</section>
+
+
+<section>
+
+<div class="about">
+
+<h2 class="titulo">
+¿Por qué elegirnos?
+</h2>
+
+<p>
+En STIFF NOVA ofrecemos atención rápida, soluciones seguras y soporte confiable para mantener tus equipos funcionando correctamente.
+</p>
+
+</div>
+
+</section>
+
+
+<section id="planes">
+
+<h2 class="titulo">
+Planes
+</h2>
+
+<div class="grid">
+
+<div class="card plan">
+
+<h3>Básico</h3>
+
+<div class="precio">
+S/30
+</div>
+
+<p>
+Diagnóstico y revisión general
+</p>
+
+</div>
+
+<div class="card plan">
+
+<h3>Estándar</h3>
+
+<div class="precio">
+S/50
+</div>
+
+<p>
+Mantenimiento completo
+</p>
+
+</div>
+
+<div class="card plan">
+
+<h3>Empresarial</h3>
+
+<div class="precio">
+Cotizar
+</div>
+
+<p>
+Soporte técnico empresarial
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+
+<section class="contacto" id="contacto">
+
+<h2>Contacto</h2>
+
+<br>
+
+<p>📞 +51 966611982</p>
+
+<br>
+
+<p>✉ andysotilpun@gmail.com</p>
+
+<br>
+
+<p>🕒 Atención: Lunes a sábado de 8:00 a.m. a 8:00 p.m.</p>
+
+<br>
+
+<p>📍 Atención en Pisco y soporte remoto a nivel nacional</p>
+
+<br><br>
+
+<a class="btn"
+href="https://wa.me/51966611982?text=Hola,%20quiero%20solicitar%20soporte%20técnico%20con%20STIFF%20NOVA"
+target="_blank">
+
+Escríbenos por WhatsApp
+
+</a>
+
+</section>
+
+<footer>
+
+© 2026 STIFF NOVA
+
+</footer>
+
+<a
+class="whatsapp"
+href="https://wa.me/51966611982?text=Hola,%20quiero%20solicitar%20soporte%20técnico%20con%20STIFF%20NOVA"
+target="_blank">
+
+💬
+
+</a>
+
+</body>
+</html>
